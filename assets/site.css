@@ -536,3 +536,4 @@ a.g-card:hover::after{transform:none}
 /* Am Handy steht bis zum ersten Wischen das Standbild der 3D-Küche */
 @media (max-width:760px),(pointer:coarse){.hero:not(.gl-ready) .stage{background:url(../img/w/hero-start.webp) center/cover no-repeat}}
 .leistung h1{font-size:clamp(25px,7.3vw,72px);overflow-wrap:anywhere;hyphens:auto}
+.hero .h-hero .ln{padding-top:.14em;margin-top:-.14em}
