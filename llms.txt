@@ -14,6 +14,9 @@
 
 ## Seiten
 - [Startseite](https://natan.saarland/): Leistungen, Projekte, Über Natan, Anfrage
+- [Küchenmontage im Saarland](https://natan.saarland/kuechenmontage/): schwierige Räume, Balken, Pfeiler, Schrägen
+- [Arbeitsplatten und Ausschnitte](https://natan.saarland/arbeitsplatten-ausschnitte/): Kochfeld, Spüle, Anpassungen vor Ort
+- [Küchenberatung vor dem Kauf](https://natan.saarland/kuechenberatung/): Einschätzung aus Monteurssicht, passendes Küchenstudio
 - [Impressum](https://natan.saarland/impressum.html)
 - [Datenschutz](https://natan.saarland/datenschutz.html)
 

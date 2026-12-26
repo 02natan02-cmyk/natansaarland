@@ -510,3 +510,29 @@ a.g-card:hover::after{transform:none}
 .foot-big.fill span{color:transparent;background:linear-gradient(90deg,var(--laser) var(--ff,0%),#25272c var(--ff,0%));-webkit-background-clip:text;background-clip:text}
 /* Hero: Text räumt beim Start der Montage schneller das Feld (weniger Überlagerung mit dem 3D-Modell) */
 .hero:not(.is-start) .hero-copy{transition:opacity .35s var(--ease),transform .5s var(--ease)}
+
+/* Startbild: Text steht sofort da, nur noch die Bewegung kommt dazu (#3418) */
+.hero .h-hero .ln>span{transform:none;animation:hoch .8s var(--ease) both}
+.hero .h-hero .ln:nth-child(2)>span{animation-delay:.06s}
+.hero .h-hero .ln:nth-child(3)>span{animation-delay:.12s}
+.hero .h-hero .ln:nth-child(4)>span{animation-delay:.18s}
+.hero .lead,.hero .hero-copy .ctas{opacity:1;transform:none;animation:schieb .7s var(--ease)}
+@keyframes hoch{from{transform:translateY(60%)}}
+@keyframes schieb{from{transform:translateY(14px)}}
+.rm .hero .h-hero .ln>span,.rm .hero .lead,.rm .hero .ctas{animation:none}
+/* Verweise auf die Leistungsseiten und deren Aufbau */
+.path-mehr{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:18px;font-size:15px}
+.path-mehr a{text-decoration:underline;text-decoration-color:var(--laser);text-underline-offset:4px}
+.leistung .intro{font-size:1.15em}
+.leistung .ctas{margin:26px 0 40px}
+.leistung .ctas .btn{color:#fff}
+.leistung .ctas .btn:hover{color:var(--ink)}
+.leistung figure{margin:30px 0}
+.leistung figure img{width:100%;max-height:78svh;object-fit:cover}
+.leistung figcaption{color:var(--mute);margin-top:10px}
+.leistung .mehr{margin-top:60px}
+.leistung .mehr a{text-decoration:none}
+
+/* Am Handy steht bis zum ersten Wischen das Standbild der 3D-Küche */
+@media (max-width:760px),(pointer:coarse){.hero:not(.gl-ready) .stage{background:url(../img/w/hero-start.webp) center/cover no-repeat}}
+.leistung h1{font-size:clamp(25px,7.3vw,72px);overflow-wrap:anywhere;hyphens:auto}

@@ -200,6 +200,8 @@
       const n = tabs[(i + 1) % tabs.length]; setTab(n.dataset.tab); n.focus();
     });
   });
+  const art = new URLSearchParams(location.search).get('art');
+  if (art === 'finden' || art === 'montage') setTab(art);
   /* Datei-Anhang: FormSubmit nimmt höchstens 10 MB an. Große Handyfotos werden vorher im Browser verkleinert,
      zu große Dateien freundlich abgelehnt – sonst landet der Besucher auf einer Fehlerseite und die Anfrage ist weg. */
   const MAX_FILE = 9.5 * 1024 * 1024, SHRINK_FROM = 2.5 * 1024 * 1024;

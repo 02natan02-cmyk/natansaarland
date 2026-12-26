@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/unbounded-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="stylesheet" href="assets/site.css?v=5">
 <script type="importmap">{"imports":{"three":"./js/three.module.min.js"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HomeAndConstructionBusiness","@id":"https://natan.saarland/#business","name":"Natan Küchenmontage","legalName":"Natan Wojtasczyk Montage & Vertrieb","description":"Premium-Küchenmontage im Saarland für schwierige Räume und Präzisionsarbeit sowie Beratung und Vermittlung beim Küchenkauf an passende Küchenstudios im Saarland.","url":"https://natan.saarland/","email":"info@natan.saarland","telephone":"+49 151 56743442","image":"https://natan.saarland/img/og.jpg","logo":"https://natan.saarland/img/apple-touch-icon.png","address":{"@type":"PostalAddress","streetAddress":"Römerstraße 25","postalCode":"66125","addressLocality":"Saarbrücken","addressRegion":"Saarland","addressCountry":"DE"},"areaServed":{"@type":"State","name":"Saarland"},"founder":{"@id":"https://natan.saarland/#natan"},"sameAs":["https://www.instagram.com/saarland.kuechen.natan/"],"knowsAbout":["Küchenmontage","Küchenmonteur","Einbauküchen","Arbeitsplatten-Ausschnitte","Küchenberatung","Küche kaufen im Saarland"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Leistungen","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Premium-Küchenmontage","areaServed":"Saarland"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Küchenberatung und Vermittlung an Küchenstudios im Saarland","areaServed":"Saarland"}}]}},{"@type":"Person","@id":"https://natan.saarland/#natan","name":"Natan Wojtasczyk","jobTitle":"Küchenmonteur und Inhaber","worksFor":{"@id":"https://natan.saarland/#business"},"sameAs":["https://natanholding.de/","https://falcon-eye.de/"]},{"@type":"WebSite","@id":"https://natan.saarland/#web","url":"https://natan.saarland/","name":"Natan Küchenmontage","inLanguage":"de-DE"}]}</script>
 </head>
@@ -121,6 +121,7 @@
           <li>Hochwertige Planungsküchen, die so aussehen sollen wie geplant</li>
         </ul>
         <a class="btn" href="#anfrage" data-mode="montage">Montage anfragen <span aria-hidden="true">→</span></a>
+        <p class="path-mehr"><a href="kuechenmontage/">Küchenmontage im Saarland</a><a href="arbeitsplatten-ausschnitte/">Arbeitsplatten &amp; Ausschnitte</a></p>
         <span class="scanline" aria-hidden="true"></span>
       </article>
       <article class="path path-b" data-scan>
@@ -133,6 +134,7 @@
           <li>Grundriss oder Handyfoto genügt für den Anfang</li>
         </ul>
         <a class="btn" href="#anfrage" data-mode="finden">Küche finden lassen <span aria-hidden="true">→</span></a>
+        <p class="path-mehr"><a href="kuechenberatung/">Küchenberatung vor dem Kauf</a></p>
         <span class="scanline" aria-hidden="true"></span>
       </article>
     </div>
@@ -437,6 +439,7 @@
     <div class="foot-row">
       <p><b>Natan Küchenmontage</b><br>Inhaber Natan Wojtasczyk<br>Römerstraße 25 · 66125 Saarbrücken</p>
       <p><a href="tel:+4915156743442">+49 151 56743442</a><br><a href="mailto:info@natan.saarland">info@natan.saarland</a><br><a href="https://www.instagram.com/saarland.kuechen.natan/" target="_blank" rel="noopener">Instagram ↗</a></p>
+      <p><a href="kuechenmontage/">Küchenmontage</a><br><a href="arbeitsplatten-ausschnitte/">Arbeitsplatten &amp; Ausschnitte</a><br><a href="kuechenberatung/">Küchenberatung</a></p>
       <p><a href="impressum.html">Impressum</a><br><a href="datenschutz.html">Datenschutz</a><br><span class="mono">Website: <a href="https://falcon-eye.de/" target="_blank" rel="noopener">Falcon Eye</a></span></p>
     </div>
     <p class="mono foot-c">© <span data-year>2026</span> Natan Küchenmontage · Küchenmontage &amp; Küchenberatung im Saarland</p>
@@ -468,7 +471,12 @@
 <script src="js/lenis.min.js" defer></script>
 <script src="js/gsap.min.js" defer></script>
 <script src="js/ScrollTrigger.min.js" defer></script>
-<script src="assets/site.js?v=4" defer></script>
-<script type="module" src="assets/montage3d.js?v=1"></script>
+<script src="assets/site.js?v=5" defer></script>
+<script>
+(()=>{const los=()=>{if(los.da)return;los.da=1;const s=document.createElement('script');s.type='module';s.src='assets/montage3d.js?v=1';document.body.appendChild(s)};
+const art=['pointerdown','touchstart','wheel','keydown','scroll'];
+if(!matchMedia('(max-width:760px),(pointer:coarse)').matches)addEventListener('load',()=>setTimeout(los,200));
+art.forEach(a=>addEventListener(a,los,{once:true,passive:true}));if(scrollY>10)los()})();
+</script>
 </body>
 </html>
